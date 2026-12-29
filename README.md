@@ -63,7 +63,7 @@ Also built for: Decode December Final Round, Decode the Storm — [Project X](ht
 
 ## Competitive Programming
 
-<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best, up from 556 and 779 in earlier contests. 32 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
+<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best, up from 556 and 779 in earlier contests. 121 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
 
 **Codeforces** — [yunuszoro46](https://codeforces.com/profile/yunuszoro46) · [practice solutions](https://github.com/yunuszoro46-sketch/ICPC-PRACTICE)
 
