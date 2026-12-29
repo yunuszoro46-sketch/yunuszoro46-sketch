@@ -63,18 +63,24 @@ Also built for: Decode December Final Round, Decode the Storm — [Project X](ht
 
 ## Competitive Programming
 
-<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best, up from 556 and 779 in earlier contests. 121 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
+<!-- codeforces-card:start -->
+<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best. 121 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
+<!-- codeforces-card:end -->
 
 **Codeforces** — [yunuszoro46](https://codeforces.com/profile/yunuszoro46) · [practice solutions](https://github.com/yunuszoro46-sketch/ICPC-PRACTICE)
 
 <details>
 <summary>Contest log</summary>
 
+<!-- codeforces-contests:start -->
+
 | Contest | Date | Rank | Rating |
 |---|---|---|---|
 | [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257) | 17 Aug 2026 | 11,178 | 779 → **917** |
 | [Codeforces Round 1089 (Div. 2)](https://codeforces.com/contest/2210) | 29 Mar 2026 | 12,544 | 556 → 779 |
 | [Educational Codeforces Round 188 (Div. 2)](https://codeforces.com/contest/2204) | 16 Mar 2026 | **2,002** | first rated contest → 556 |
+
+<!-- codeforces-contests:end -->
 
 </details>
 
