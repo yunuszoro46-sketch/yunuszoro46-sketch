@@ -54,7 +54,7 @@ Alongside projects, I'm strengthening my computer science fundamentals — data 
 | Result | Competition | Details |
 |---|---|---|
 | **Champion** (1st place) | 9th DRMC International Tech Carnival 2026 — AI Web Development segment | Organized by DRMC IT Club · Project: [Smart Club Operations](https://github.com/yunuszoro46-sketch/9th-DRMC-International-Tech-Carnival-2026-) |
-| **Champion** | UAP HackApex Intra Hackathon | Project: [StayOn](https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon) (team) |
+| **Champion** (1st place) | UAP HackApex Intra Hackathon | Project: [StayOn](https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon) (team) |
 | **Rising Star** | Mini Hackathon Contest, Dev Fusion — May 2026 | Software &amp; Hardware Club, CSE-UAP · Team "The Beta Testers" |
 
 Also built for: Decode December Final Round, Decode the Storm — [Project X](https://github.com/yunuszoro46-sketch/project-X) (team) · 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](https://github.com/yunuszoro46-sketch/DhakaPath) · HackOberfest Hack Day Dhaka — [TeamMate](https://github.com/yunuszoro46-sketch/HackOberfest-Hack-Day-Dhaka)
@@ -114,7 +114,7 @@ Also built for: Decode December Final Round, Decode the Storm — [Project X](ht
 
 </details>
 
-<a href="https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon"><img src="./assets/project-stayon.svg" width="100%" alt="stayon — generator rosters for load-shedding days: a provably optimal schedule under capacity and diesel limits, with a reason for every shop left dark. Team project, UAP HackApex. JavaScript, Node.js." /></a>
+<a href="https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon"><img src="./assets/project-stayon.svg" width="100%" alt="stayon — generator rosters for load-shedding days: a provably optimal schedule under capacity and diesel limits, with a reason for every shop left dark. 1st place team project, UAP HackApex Intra Hackathon. JavaScript, Node.js." /></a>
 
 **StayOn** — [source](https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon) · [live demo](https://hackapex-intra-hackathon-6d7w.onrender.com/)
 
