@@ -25,6 +25,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yunus-been-hashem-7632b3444/">LinkedIn</a> ·
   <a href="https://github.com/yunuszoro46-sketch">GitHub</a> ·
+  <a href="https://codeforces.com/profile/yunuszoro46">Codeforces</a> ·
   <a href="#featured-projects">Projects</a> ·
   <a href="#achievements">Achievements</a> ·
   <a href="#contact">Contact</a>
@@ -34,13 +35,13 @@
 
 <img src="./assets/prompt-whoami.svg" height="26" alt="yunus@uap:~$ neofetch" />
 
-<img src="./assets/neofetch.svg" width="100%" alt="neofetch card: Yunus Been Hashem, Aspiring Software Engineer. CSE at University of Asia Pacific, Dhaka (UTC+6). Focus: AI-powered apps and full-stack. Stack: TypeScript, Java, C++, Python. Tools: Node.js, React, Next.js, SQLite, Git. 2× hackathon champion, 1× rising star. Open to internships and hackathon teams." />
+<img src="./assets/neofetch.svg" width="100%" alt="neofetch card: Yunus Been Hashem, Aspiring Software Engineer. CSE at University of Asia Pacific, Dhaka (UTC+6). Focus: AI-powered apps and full-stack. Stack: TypeScript, Java, C++, Python. Tools: Node.js, React, Next.js, SQLite, Git. 2× hackathon champion, 1× rising star. Contests: codeforces/yunuszoro46. Open to internships and hackathon teams." />
 
 <img src="./assets/prompt-about.svg" height="26" alt="yunus@uap:~$ cat about.md" />
 
 ## About Me
 
-I'm a Computer Science and Engineering undergraduate at the **University of Asia Pacific (UAP)** in Dhaka. I like software that solves a specific problem for specific people: event registration for a student club, generator schedules during load-shedding, routes and fares for Dhaka commuters.
+I'm a Computer Science and Engineering undergraduate at the **University of Asia Pacific (UAP)** in Dhaka. I like software that solves a specific problem for specific people: event registration for a student club, generator schedules during load-shedding, flood forecasts and rescue coordination for Bangladesh.
 
 Most of what I've built started at a hackathon. The format suits me: a fixed deadline, a real brief, and a working demo at the end. Lately I've focused on **AI-powered applications**, with one rule I try to keep: the core logic should be deterministic and tested, and the model should add value on top of it rather than hold the system up. I use AI coding tools in my workflow and check their output with automated tests.
 
@@ -56,11 +57,46 @@ Alongside projects, I'm strengthening my computer science fundamentals — data 
 | **Champion** | UAP HackApex Intra Hackathon | Project: [StayOn](https://github.com/yunuszoro46-sketch/HackApex-Intra-Hackathon) (team) |
 | **Rising Star** | Mini Hackathon Contest, Dev Fusion — May 2026 | Software &amp; Hardware Club, CSE-UAP · Team "The Beta Testers" |
 
-Also built for: 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](https://github.com/yunuszoro46-sketch/DhakaPath) · HackOberfest Hack Day Dhaka — [TeamMate](https://github.com/yunuszoro46-sketch/HackOberfest-Hack-Day-Dhaka)
+Also built for: Decode December Final Round, Decode the Storm — [Project X](https://github.com/yunuszoro46-sketch/project-X) (team) · 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](https://github.com/yunuszoro46-sketch/DhakaPath) · HackOberfest Hack Day Dhaka — [TeamMate](https://github.com/yunuszoro46-sketch/HackOberfest-Hack-Day-Dhaka)
 
-<img src="./assets/prompt-projects.svg" height="26" alt="yunus@uap:~$ ls -la ~/projects  # 4 selected" />
+<img src="./assets/prompt-codeforces.svg" height="26" alt="yunus@uap:~$ cf stats yunuszoro46" />
+
+## Competitive Programming
+
+<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best, up from 556 and 779 in earlier contests. 32 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
+
+**Codeforces** — [yunuszoro46](https://codeforces.com/profile/yunuszoro46) · [practice solutions](https://github.com/yunuszoro46-sketch/ICPC-PRACTICE)
+
+<details>
+<summary>Contest log</summary>
+
+| Contest | Date | Rank | Rating |
+|---|---|---|---|
+| [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257) | 17 Aug 2026 | 11,178 | 779 → **917** |
+| [Codeforces Round 1089 (Div. 2)](https://codeforces.com/contest/2210) | 29 Mar 2026 | 12,544 | 556 → 779 |
+| [Educational Codeforces Round 188 (Div. 2)](https://codeforces.com/contest/2204) | 16 Mar 2026 | **2,002** | first rated contest → 556 |
+
+</details>
+
+<img src="./assets/prompt-projects.svg" height="26" alt="yunus@uap:~$ ls -la ~/projects  # 5 selected" />
 
 ## Featured Projects
+
+<a href="https://github.com/yunuszoro46-sketch/Rokkha"><img src="./assets/project-rokkha.svg" width="100%" alt="rokkha — flood safety for Bangladesh: a daily XGBoost flood forecast for 56 districts, alerts from three separate signals, no-account SOS, and a rescue room where a person confirms every team. Team project. Next.js, TypeScript, FastAPI, MongoDB, XGBoost." /></a>
+
+**Rokkha (রক্ষা)** — [source](https://github.com/yunuszoro46-sketch/Rokkha) · [live demo](https://rokkha-tawny.vercel.app) · [video](https://rokkha-tawny.vercel.app/rokkha-demo.mp4)
+
+<details>
+<summary>Key features</summary>
+
+- Daily chance of unusual flooding for 56 districts, from satellite flood maps, rain and river data
+- Alerts from three separate signals: the flood model, measured river levels and heavy rain coming; each shows its source and time
+- SOS form that needs no account, in Bangla or English; a rescue room ranks teams and a person confirms every assignment
+- Tested on years the model never learned from, with misses and false alarms published alongside the hits
+- Not an official warning service: in danger call 999, for flood information call 1090
+- **Stack:** Next.js · TypeScript · Tailwind CSS · MapLibre GL · FastAPI · MongoDB · XGBoost
+
+</details>
 
 <a href="https://github.com/yunuszoro46-sketch/9th-DRMC-International-Tech-Carnival-2026-"><img src="./assets/project-smart-club.svg" width="100%" alt="smart-club-ops — event platform for student clubs with a registration form builder, server-enforced rules and revocable QR digital passes. Champion project, AI Web Development, 9th DRMC International Tech Carnival 2026. React, Vite, Node.js, SQLite, JWT." /></a>
 
@@ -93,18 +129,19 @@ Also built for: 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](
 
 </details>
 
-<a href="https://github.com/yunuszoro46-sketch/DhakaPath"><img src="./assets/project-dhakapath.svg" width="100%" alt="dhakapath — route, fare and street-alert assistant for Dhaka commuters; a transit graph decides routes and fares and it works without an AI key. Team project, INIF 2026. Node.js, vanilla JavaScript, Leaflet." /></a>
+<a href="https://github.com/yunuszoro46-sketch/project-X"><img src="./assets/project-x.svg" width="100%" alt="project-x — autonomous drone fleet for disaster relief: a plan, check, then fly controller delivers medical orders around storms, no-fly zones and blackouts. 638.77 on the public maps, playable in the browser. Team project, Decode December Final Round. Python, Pyodide." /></a>
 
-**DhakaPath** — [source](https://github.com/yunuszoro46-sketch/DhakaPath) · [live demo](https://threerd-iait-national-it-fest-hackathon.onrender.com/)
+**Project X** — [source](https://github.com/yunuszoro46-sketch/project-X) · [play in browser](https://yunuszoro46-sketch.github.io/project-X/)
 
 <details>
 <summary>Key features</summary>
 
-- The network graph decides routes, fares and alerts; AI only interprets messages and phrases explanations — everything works without an AI key
-- Bus and MRT-6 fares follow published official rates; rickshaw and CNG fares are clearly labelled as estimates
-- Monsoon mode for heavy-rain disruptions, full Bangla interface, admin CMS for alerts
-- 96 automated tests; one Node.js process, no database, no required dependencies
-- **Stack:** Node.js · vanilla JavaScript (ES modules) · Leaflet · optional Gemini / Groq
+- Buys the fleet, then decides every drone's action on each of 240 ticks to deliver medical and relief orders
+- Plans up to three trips ahead per drone, and simulates each trip's movement and battery before the drone takes off
+- Handles drifting storms, no-fly zones, hub blackouts, charging queues and hidden recon orders
+- Combined score of 638.77 on the four official public maps, up from 583.47 for the first version; no crashes or no-fly-zone hits
+- Playable in the browser: pick a fleet and compare your match with our bot's
+- **Stack:** Python (standard library only) · large neighbourhood search · Pyodide for the browser game
 
 </details>
 
@@ -129,7 +166,7 @@ Also built for: 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](
 
 ## Tech Stack
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack. Languages: Java, C++, Python, TypeScript, JavaScript. Frontend: React, Next.js, Vite, Tailwind, HTML/CSS. Backend: Node.js, REST APIs, SQLite. AI: Gemini API, OpenAI-compatible APIs, Groq, Tavily. Testing: Vitest, Playwright, node:test. Tools: Git, GitHub, Linux, VS Code, Render, Vercel. Learning: DSA, Java fundamentals, system design, agent tooling." />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack. Languages: Java, C++, Python, TypeScript, JavaScript. Frontend: React, Next.js, Vite, Tailwind, HTML/CSS. Backend: Node.js, REST APIs, SQLite, FastAPI, MongoDB. AI: Gemini API, OpenAI-compatible APIs, Groq, Tavily, XGBoost. Testing: Vitest, Playwright, node:test. Tools: Git, GitHub, Linux, VS Code, Render, Vercel. Learning: DSA, Java fundamentals, system design, agent tooling." />
 
 <img src="./assets/prompt-learning.svg" height="26" alt="yunus@uap:~$ git log --oneline learning/" />
 
@@ -152,6 +189,7 @@ Also built for: 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](
 <p align="center">
   <a href="https://www.linkedin.com/in/yunus-been-hashem-7632b3444/"><code>→ linkedin/yunus-been-hashem</code></a>&nbsp;
   <a href="https://github.com/yunuszoro46-sketch"><code>→ github/yunuszoro46-sketch</code></a>&nbsp;
+  <a href="https://codeforces.com/profile/yunuszoro46"><code>→ codeforces/yunuszoro46</code></a>&nbsp;
   <a href="#featured-projects"><code>→ ~/projects</code></a>
 </p>
 
