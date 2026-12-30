@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yunus-been-hashem-7632b3444/">LinkedIn</a> ·
   <a href="https://github.com/yunuszoro46-sketch">GitHub</a> ·
-  <a href="https://codeforces.com/profile/yunuszoro46">Codeforces</a> ·
+  <a href="https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/">Play my portfolio</a> ·
   <a href="#featured-projects">Projects</a> ·
   <a href="#achievements">Achievements</a> ·
   <a href="#contact">Contact</a>
@@ -35,7 +35,7 @@
 
 <img src="./assets/prompt-whoami.svg" height="26" alt="yunus@uap:~$ neofetch" />
 
-<img src="./assets/neofetch.svg" width="100%" alt="neofetch card: Yunus Been Hashem, Aspiring Software Engineer. CSE at University of Asia Pacific, Dhaka (UTC+6). Focus: AI-powered apps and full-stack. Stack: TypeScript, Java, C++, Python. Tools: Node.js, React, Next.js, SQLite, Git. 2× hackathon champion, 1× rising star. Contests: codeforces/yunuszoro46. Open to internships and hackathon teams." />
+<img src="./assets/neofetch.svg" width="100%" alt="neofetch card: Yunus Been Hashem, Aspiring Software Engineer. CSE at University of Asia Pacific, Dhaka (UTC+6). Focus: AI-powered apps and full-stack. Stack: TypeScript, Java, C++, Python. Tools: Node.js, React, Next.js, SQLite, Git. 2× hackathon champion, 1× rising star. Portfolio: Night Drive, playable in the browser. Open to internships and hackathon teams." />
 
 <img src="./assets/prompt-about.svg" height="26" alt="yunus@uap:~$ cat about.md" />
 
@@ -68,30 +68,15 @@ Alongside projects, I'm strengthening my computer science fundamentals — data 
 
 Also built for: Decode December Final Round, Decode the Storm — [Project X](https://github.com/yunuszoro46-sketch/project-X) (team) · 3rd IAIT National IT Fest Hackathon (INIF 2026) — [DhakaPath](https://github.com/yunuszoro46-sketch/DhakaPath) · HackOberfest Hack Day Dhaka — [TeamMate](https://github.com/yunuszoro46-sketch/HackOberfest-Hack-Day-Dhaka)
 
-<img src="./assets/prompt-codeforces.svg" height="26" alt="yunus@uap:~$ cf stats yunuszoro46" />
+<img src="./assets/prompt-play.svg" height="26" alt="yunus@uap:~$ ./night-drive --play" />
 
-## Competitive Programming
+## Play My Portfolio
 
-<!-- codeforces-card:start -->
-<a href="https://codeforces.com/profile/yunuszoro46"><img src="./assets/codeforces.svg" width="100%" alt="Codeforces profile yunuszoro46: rating 917, a personal best. 121 problems solved, 3 rated contests, best contest rank 2,002. As of 29 December 2026." /></a>
-<!-- codeforces-card:end -->
+<a href="https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/"><img src="./assets/night-drive.webp" width="100%" alt="Night Drive, my playable portfolio: a black flying car drives down a rainy neon street with my projects on the billboards and a black hole at the far end. Click to play in the browser." /></a>
 
-**Codeforces** — [yunuszoro46](https://codeforces.com/profile/yunuszoro46) · [practice solutions](https://github.com/yunuszoro46-sketch/ICPC-PRACTICE)
+**Night Drive** — [play in browser](https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/) · [source](https://github.com/yunuszoro46-sketch/Personal-website-Portfolio)
 
-<details>
-<summary>Contest log</summary>
-
-<!-- codeforces-contests:start -->
-
-| Contest | Date | Rank | Rating |
-|---|---|---|---|
-| [Codeforces Round 1117 (Div. 2)](https://codeforces.com/contest/2257) | 17 Aug 2026 | 11,178 | 779 → **917** |
-| [Codeforces Round 1089 (Div. 2)](https://codeforces.com/contest/2210) | 29 Mar 2026 | 12,544 | 556 → 779 |
-| [Educational Codeforces Round 188 (Div. 2)](https://codeforces.com/contest/2204) | 16 Mar 2026 | **2,002** | first rated contest → 556 |
-
-<!-- codeforces-contests:end -->
-
-</details>
+Drive a flying car through a rainy city at 2 AM and read my projects on the billboards. It runs in the browser with nothing to install, on a computer or a phone, and there is a plain page if you would rather just read.
 
 <img src="./assets/prompt-projects.svg" height="26" alt="yunus@uap:~$ ls -la ~/projects  # 5 selected" />
 
@@ -204,7 +189,7 @@ Also built for: Decode December Final Round, Decode the Storm — [Project X](ht
 <p align="center">
   <a href="https://www.linkedin.com/in/yunus-been-hashem-7632b3444/"><code>→ linkedin/yunus-been-hashem</code></a>&nbsp;
   <a href="https://github.com/yunuszoro46-sketch"><code>→ github/yunuszoro46-sketch</code></a>&nbsp;
-  <a href="https://codeforces.com/profile/yunuszoro46"><code>→ codeforces/yunuszoro46</code></a>&nbsp;
+  <a href="https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/"><code>→ play/night-drive</code></a>&nbsp;
   <a href="#featured-projects"><code>→ ~/projects</code></a>
 </p>
 
