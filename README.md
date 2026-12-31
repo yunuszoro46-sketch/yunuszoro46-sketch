@@ -72,11 +72,11 @@ Also built for: Decode December Final Round, Decode the Storm — [Project X](ht
 
 ## Play My Portfolio
 
-<a href="https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/"><img src="./assets/night-drive.webp" width="100%" alt="Night Drive, my playable portfolio: a black flying car drives down a rainy neon street with my projects on the billboards and a black hole at the far end. Click to play in the browser." /></a>
+<a href="https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/"><img src="./assets/night-drive.webp" width="100%" alt="Night Drive, my playable portfolio: a black flying car flies down a street of falling green code toward a glowing column of geometry. Click to play in the browser." /></a>
 
 **Night Drive** — [play in browser](https://yunuszoro46-sketch.github.io/Personal-website-Portfolio/) · [source](https://github.com/yunuszoro46-sketch/Personal-website-Portfolio)
 
-Drive a flying car through a rainy city at 2 AM and read my projects on the billboards. It runs in the browser with nothing to install, on a computer or a phone, and there is a plain page if you would rather just read.
+Drive a flying car through a city that tells my story. My projects are on the billboards, my art is on the streets, and the gates lead to parallel universes. It runs in the browser with nothing to install, on a computer or a phone, and there is a plain page if you would rather just read.
 
 <img src="./assets/prompt-projects.svg" height="26" alt="yunus@uap:~$ ls -la ~/projects  # 5 selected" />
 
